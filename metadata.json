@@ -1,0 +1,8 @@
+{
+  "name": "AI Tounsi - Iyed Harrabi Edition",
+  "description": "A high-performance, multi-language AI platform featuring secure authentication, advanced code generation (Build Studio), image generation, and 5 custom themes. Developed by Author Iyed Harrabi.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}

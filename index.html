@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Tounsi | Iyed Harrabi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              arabic: ['Cairo', 'sans-serif'],
+            },
+            colors: {
+              'theme-1-bg': '#0f172a',
+              'theme-1-primary': '#3b82f6',
+              'theme-2-bg': '#ffffff',
+              'theme-2-primary': '#6366f1',
+              'theme-3-bg': '#000000',
+              'theme-3-primary': '#22c55e',
+              'theme-4-bg': '#2a0a18',
+              'theme-4-primary': '#db2777',
+              'theme-5-bg': '#1e1b4b',
+              'theme-5-primary': '#f59e0b',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #4b5563; 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #6b7280; 
+      }
+      .font-arabic { font-family: 'Cairo', sans-serif; }
+      
+      /* Markdown Code Styles */
+      pre {
+        background-color: #1e293b;
+        border-radius: 0.5rem;
+        padding: 1rem;
+        overflow-x: auto;
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+        border: 1px solid #374151;
+      }
+      code {
+        font-family: 'Menlo', 'Monaco', 'Courier New', monospace;
+        font-size: 0.875rem;
+        color: #e2e8f0;
+      }
+      /* Inline code */
+      p code {
+        background-color: #374151;
+        padding: 0.1rem 0.3rem;
+        border-radius: 0.25rem;
+        color: #60a5fa;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.40.0",
+    "marked": "https://esm.sh/marked@15.0.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-900 text-white overflow-hidden">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
